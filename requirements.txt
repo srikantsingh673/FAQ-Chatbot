@@ -1,0 +1,9 @@
+pandas
+sentence-transformers
+faiss-cpu
+transformers>=4.41.0
+torch    # For CPU-only; see GPU note below
+# Optional (GPU + memory saving):
+bitsandbytes
+hf-xet==1.1.8
+openai

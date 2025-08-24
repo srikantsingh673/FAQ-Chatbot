@@ -1,0 +1,97 @@
+question,answer
+What is Python?,Python is a high-level programming language.
+Who created Python?,Python was created by Guido van Rossum.
+When was Python first released?,Python was first released in 1991.
+What is PEP 8?,PEP 8 is the style guide for writing Python code.
+What is a Python list?,"A list is a mutable, ordered sequence of elements in Python."
+What is a tuple in Python?,"A tuple is an immutable, ordered sequence of elements."
+What is a dictionary in Python?,A dictionary is a collection of key-value pairs.
+What is a set in Python?,A set is an unordered collection of unique elements.
+How do you install Python?,You can install Python from python.org or using a package manager.
+What is pip?,pip is the package installer for Python.
+How do you install a package using pip?,Use pip install package_name in the command line.
+What is virtualenv?,virtualenv is a tool to create isolated Python environments.
+What is a Python module?,A module is a file containing Python definitions and statements.
+What is a Python package?,A package is a collection of Python modules.
+How do you import a module in Python?,Use the import statement followed by the module name.
+What is a function in Python?,A function is a block of reusable code that performs a specific task.
+How do you define a function in Python?,Use the def keyword followed by the function name.
+What is a lambda function?,A lambda function is an anonymous function defined with the lambda keyword.
+What are Python's data types?,"Common data types include int, float, str, list, tuple, dict, and set."
+What is a string in Python?,A string is a sequence of characters enclosed in quotes.
+How do you write a comment in Python?,Use the # symbol to start a comment.
+What is indentation in Python?,Indentation is used to define blocks of code in Python.
+What are Python's logical operators?,"and, or, and not are logical operators in Python."
+What is a loop in Python?,A loop is used to repeat a block of code multiple times.
+What are the types of loops in Python?,Python supports for and while two types of loops.
+How do you write a for loop in Python?,Use the for keyword followed by a variable and iterable.
+How do you write a while loop in Python?,Use the while keyword followed by a condition.
+What is a list comprehension?,A concise way to create lists using a single line of code.
+What is an exception in Python?,An exception is an error that occurs during program execution.
+How do you handle exceptions in Python?,"Use try, except blocks to handle exceptions."
+What is the difference between == and is in Python?,"== compares values, is compares identities."
+What is None in Python?,None is a special constant representing the absence of a value.
+What is a class in Python?,A class is a blueprint for creating objects.
+How do you define a class in Python?,Use the class keyword followed by the class name.
+What is an object in Python?,An object is an instance of a class.
+What is inheritance in Python?,Inheritance allows a class to inherit attributes and methods from another class.
+What is polymorphism in Python?,Polymorphism allows different classes to be treated as instances of the same class through a common interface.
+What is encapsulation in Python?,Encapsulation is the bundling of data and methods that operate on that data.
+What is the self keyword in Python?,self refers to the instance of the class in class methods.
+What is __init__ in Python?,__init__ is the constructor method in Python classes.
+What is recursion in Python?,Recursion is a function calling itself.
+What is a decorator in Python?,A decorator is a function that modifies another function.
+What are *args and **kwargs?,"*args is for variable-length arguments, **kwargs is for keyword arguments."
+What is a generator in Python?,A generator yields values one at a time using the yield keyword.
+What is a context manager?,A context manager manages resources with the with statement.
+What is the with statement?,The with statement is used for resource management.
+What is the difference between deep copy and shallow copy?,"A shallow copy copies references, a deep copy copies values."
+What is the GIL?,The Global Interpreter Lock is a mutex that protects access to Python objects.
+How do you create a Python script?,Write code in a .py file and run it with the Python interpreter.
+What are Python's built-in functions?,"Python includes functions like len(), print(), type(), etc."
+What is the difference between Python 2 and Python 3?,Python 3 is the current version with many improvements over Python 2.
+How do you convert a string to an integer?,Use the int() function.
+How do you convert an integer to a string?,Use the str() function.
+What is type casting in Python?,Type casting is converting one data type into another.
+What is slicing in Python?,Slicing extracts a portion of a sequence.
+What is a docstring?,"A docstring is a string used to document a function, class, or module."
+What are Python's numeric types?,"int, float, and complex are numeric types."
+What is a boolean in Python?,A boolean represents True or False values.
+What is a byte object?,A byte object is an immutable sequence of bytes.
+What is a frozenset?,frozenset is an immutable version of a set.
+What is the zip() function?,zip() combines multiple iterables element-wise.
+What is map() in Python?,map() applies a function to all items in an iterable.
+What is filter() in Python?,filter() filters items in an iterable based on a function.
+What is reduce() in Python?,reduce() applies a function cumulatively to items in an iterable.
+What is enumerate()?,enumerate() adds a counter to an iterable.
+What is list unpacking?,List unpacking assigns elements of a list to variables.
+What are Python's comparison operators?,"==, !=, <, >, <=, >= are comparison operators."
+What is a boolean expression?,An expression that evaluates to True or False.
+What is a pass statement?,pass is a null statement used as a placeholder.
+What is the continue statement?,continue skips the current iteration in a loop.
+What is the break statement?,break exits the nearest enclosing loop.
+What is the range() function?,range() generates a sequence of numbers.
+What is an iterator in Python?,An iterator is an object with a __next__() method.
+What is an iterable in Python?,An iterable is an object that can return an iterator.
+How do you open a file in Python?,Use the open() function.
+How do you read a file in Python?,"Use read(), readline(), or readlines() methods."
+How do you write to a file in Python?,Use write() or writelines() methods.
+What is the difference between text and binary files?,"Text files contain characters, binary files contain bytes."
+What is exception chaining?,Exception chaining is preserving the original exception when raising a new one.
+What is the assert statement?,"assert is used for debugging, to test if a condition is true."
+What is unittest in Python?,unittest is the built-in unit testing framework in Python.
+What is pytest?,pytest is a popular third-party testing framework for Python.
+What is mocking in testing?,Mocking replaces parts of the system under test with mock objects.
+What is the os module?,os provides a way to interact with the operating system.
+What is the sys module?,sys provides access to system-specific parameters and functions.
+What is JSON in Python?,"JSON is a format for storing and exchanging data, supported via the json module."
+How do you parse JSON in Python?,Use json.loads() to parse JSON strings.
+How do you convert Python to JSON?,Use json.dumps() to convert Python objects to JSON.
+What is regular expression in Python?,A regular expression is a pattern used to match strings.
+How do you use regex in Python?,Use the re module for regular expressions.
+What is the time module?,time provides functions to work with time.
+What is the datetime module?,datetime provides classes for manipulating dates and times.
+What is the math module?,math provides mathematical functions.
+What is the random module?,random provides functions for generating random numbers.
+What is logging in Python?,logging is the standard module for logging messages.
+What is the subprocess module?,subprocess allows you to spawn new processes.
